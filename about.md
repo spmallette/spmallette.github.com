@@ -19,6 +19,9 @@ commitment to advancing graph computing in both industry and open source.
 
 ## Articles & Presentations
 
+- **16 NOV 2026 - AWS Database Blog:** [Exploring new features of Apache TinkerPop 3.8.x in Amazon Neptune](https://aws.amazon.com/blogs/database/exploring-new-features-of-apache-tinkerpop-3-8-x-in-amazon-neptune/)  
+  Covers the upgrade to TinkerPop 3.8.x in Neptune 1.5.0.0, including semantic changes to `repeat()`, `choose()` and `by()`, numeric type promotion, removed and renamed steps, and expanded Data Flow Engine (DFE) coverage.
+
 - **29 APR 2026 - AWS Database Blog:** [Exploring type-safe .NET development for Amazon Neptune with Gremlinq](https://aws.amazon.com/blogs/database/exploring-type-safe-net-development-for-amazon-neptune-with-gremlinq/)  
   Co-authored with Daniel Weber, the author of Gremlinq, this post describes advanced features of Gremlinq and how it can be best used with Amazon Neptune.
 
